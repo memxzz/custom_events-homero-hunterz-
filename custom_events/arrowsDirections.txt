@@ -1,0 +1,11 @@
+ 
+value1 = notes to change
+
+example value1 = 1,3,4 (notes 1,3 and 4 will be changed)
+
+value2 = opponent/player, notes angle, tween duration,change/not change/only change scroll direction and ease mode
+(0 = not change, 1 = change, 2 = only change)
+
+example value2 = 0,180,1,1,sineIn
+
+(1 for opponent, 0 for player)(last value if 0 the scroll direction doesn't change, if is 1 it does change)
