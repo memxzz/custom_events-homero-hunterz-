@@ -53,7 +53,7 @@ function moveArrows(arrows,duration,givenPosition,mode,ogValues1,target,easeMode
            }
        end
        local adaptedY = (pos.y * -1)+offsetYDetermic()
-       if downscroll then adaptedY = pos.y + 570 debugPrint("huh") end
+       if downscroll then adaptedY = pos.y + 570 end
        --debugPrint(tostring(adaptedY)..", "..tostring(pos.y))
        noteTweenX(
            tostring(target).."moveArrowX"..tostring(ogValues1[i]),

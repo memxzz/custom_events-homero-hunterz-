@@ -1,4 +1,5 @@
 local allowCountdown = false
+local onVideoEnd = false
 function mysplit (inputstr, sep)
    -- if sep is null, set it as space
    if sep == nil then
@@ -20,9 +21,14 @@ function float_to_bool(f)
 end
 function onEvent(name,value1,value2)
    local variables = mysplit(value2,",")
-   local canSkip = float_to_bool(variables[1])
-   local forMidSong = float_to_bool(variables[2])
-   debugPrint("why")
-
-   startVideo(tostring(value1),canSkip,forMidSong,false,false)
+   local canSkip = float_to_bool(tonumber(variables[1]))
+   local forMidSong = float_to_bool(tonumber(variables[2]))
+   local endSongAfterVideo = float_to_bool(tonumber(variables[3]))
+   --debugPrint("why")
+   onVideoEnd = endSongAfterVideo
+   startVideo(tostring(value1),canSkip,false)
+end
+function onVideoFinished()
+    -- LIMPIA EL ESTADO DE CUTSCENE
+    if onVideoEnd then endSong() end
 end

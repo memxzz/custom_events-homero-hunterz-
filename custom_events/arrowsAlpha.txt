@@ -1,0 +1,11 @@
+ 
+value1 = notes to change
+
+example value1 = 1,3,4 (notes 1,3 and 4 will be changed)
+
+value2 = opponent/player, value, time, easemode
+
+
+example value2 = 0,0.5,2,sineIn
+
+(1 for opponent, 0 for player)

@@ -21,8 +21,8 @@ function ntdFIX()
     end
    --if true then return end
   -- debugPrint("SATAN!!!")
-    makeLuaText("debugplz",oppositeToDefaultOrientation)
-  addLuaText("debugplz")
+    --makeLuaText("debugplz",oppositeToDefaultOrientation)
+  --addLuaText("debugplz")
   --if not oppositeToDefaultOrientation then return end
 -- Lua: pasamos la variable downscroll a Haxe
   -- if not oppositeToDefaultOrientation then return end
@@ -103,7 +103,7 @@ function turnArrows(arrows,duration,angle,changeScrollDirection,target,easeMode)
            )
         end
         oppositeToDefaultOrientation = false
-        debugPrint(angle)
+        --debugPrint(angle)
         if angle >= 180 or angle <= -180 then oppositeToDefaultOrientation = true end
         if changeScrollDirection == 1 or changeScrollDirection == 2 then
             noteTweenDirection(

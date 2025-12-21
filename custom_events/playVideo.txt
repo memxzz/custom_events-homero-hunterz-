@@ -3,7 +3,10 @@ function that plays video jaja
 value1: has to be the video's name, just name.
 1: true
 0: false
-value2: variables (canSkip: if the video is skipable by pressing enter or space, forMidSong: if the song will pause til the video ends,
-playOnStart: if the video plays before the song loades
+value2: variables (
+canSkip: if the video is skipable by pressing enter or space,
+forMidSong: if the song will pause til the video ends,
+playOnStart: if the video plays before the song loades,
+endAfterVideoEnds: the songs stops after the video finished playing,
 )
 example of value2: 0,1
